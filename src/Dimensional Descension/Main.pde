@@ -5,18 +5,25 @@ import gifAnimation.*;
 Player player01;
 Enemy enemy01;
 ArrayList<Player> player = new ArrayList<Player>();
+ArrayList<Enemy> enemy = new ArrayList<Enemy>();
+ArrayList<Projectile> projectile = new ArrayList<Projectile>();
 PImage King;
 
 void setup() {
 size(1000,750);
 imageMode(CENTER);
 player.add(new Player());
+enemy.add(new Enemy(int(random(width)),-60));
 }
 void draw() {
 background(50,80,77);
 for (Player p : player) {
 p.move();
 p.displayed();
+}
+   for (Enemy e : enemy) {
+   e.move();
+  e.displayed();
 }
 }
 void keyPressed() {
@@ -28,4 +35,10 @@ for (Player p : player) {
 p.move();
 p.displayed();
  }
+
+void startScreen () {
+ background(40,18,225); 
+fill(225);
+text("press any key to start game....",width/2,height/2);
+}
 }

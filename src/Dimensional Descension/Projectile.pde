@@ -1,3 +1,4 @@
+// By Theo
 class Projectile {
   int x, y, w, h, speed;
   PImage l1;

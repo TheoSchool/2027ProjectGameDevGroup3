@@ -36,9 +36,10 @@ p.move();
 p.displayed();
  }
 
+}
+
 void startScreen () {
  background(40,18,225); 
 fill(225);
 text("press any key to start game....",width/2,height/2);
-}
 }

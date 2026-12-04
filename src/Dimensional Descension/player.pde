@@ -21,6 +21,8 @@ void displayed() {
 image(pI,x,y);
 fill(22,200,9);
 //ellipse(x,y,w,h); 
+text(health,CENTER,RIGHT);
+text(score,TOP,LEFT);
 }
 
 void move() {

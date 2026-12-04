@@ -38,6 +38,17 @@ p.displayed();
 
 }
 
+void keyReleased(){
+for (Player p : player) {
+    if (key == 'w' || key == 'W' || keyCode == UP)    p.moveUp = false;
+    if (key == 's' || key == 'S' || keyCode == DOWN)  p.moveDown = false;
+    if (key == 'a' || key == 'A' || keyCode == LEFT)  p.moveLeft = false;
+    if (key == 'd' || key == 'D' || keyCode == RIGHT) p.moveRight = false;
+    p.move();
+    p.displayed();
+}
+}
+
 void startScreen () {
  background(40,18,225); 
 fill(225);

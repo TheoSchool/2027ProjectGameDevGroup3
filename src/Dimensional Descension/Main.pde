@@ -8,6 +8,8 @@ ArrayList<Player> player = new ArrayList<Player>();
 ArrayList<Enemy> enemy = new ArrayList<Enemy>();
 ArrayList<Projectile> projectile = new ArrayList<Projectile>();
 PImage King;
+int w,s,d,a,projectilespeed,score;
+boolean play;
 
 void setup() {
 size(1000,750);

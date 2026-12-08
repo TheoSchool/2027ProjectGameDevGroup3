@@ -8,7 +8,7 @@ ArrayList<Player> player = new ArrayList<Player>();
 ArrayList<Enemy> enemy = new ArrayList<Enemy>();
 ArrayList<Projectile> projectile = new ArrayList<Projectile>();
 PImage King;
-int w,s,d,a,projectilespeed,score;
+int w,s,d,a,projectilespeed,score,gameState;
 boolean play;
 
 void setup() {
@@ -27,6 +27,10 @@ p.displayed();
    e.move();
   e.displayed();
 }
+if(gameState==0) {
+startScreen();
+} else if (gameState ==1);
+
 }
 void keyPressed() {
 for (Player p : player) {
@@ -54,5 +58,13 @@ for (Player p : player) {
 void startScreen () {
  background(40,18,225); 
 fill(225);
+textSize(50);
+TextAlign(CENTER,CENTER);
 text("press any key to start game....",width/2,height/2);
+}
+
+void mousePressed(){
+if (gameState ==0) {
+gameState =1; 
+}
 }

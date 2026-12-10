@@ -25,7 +25,15 @@ background(50,80,77);
 for (Player p : player) {
 p.move();
 p.displayed();
+
 }
+
+   for(int i=projectile.size()-1; i>=0; i--) {
+    Projectile proj= projectile.get(i);
+    proj.move();
+    proj.display();
+    }
+
    for (Enemy e : enemy) {
    e.move();
   e.displayed();
@@ -46,6 +54,10 @@ for (Player p : player) {
  if (key == 'd' || key == 'D' || keyCode == RIGHT) p.moveRight = true;
 p.move();
 p.displayed();
+
+if (key =='c'|| key == 'C') {  
+    projectile.add(new Projectile(p.x,p.y));
+  }
  }
 
 }

@@ -15,16 +15,19 @@ class Enemy {
     pI=loadImage("Parasite.png");
     speed = 3;
     health = 100;
+isHit=true;
     }
 
   void display() {
     fill(220, 40, 40); 
-    ellipse(x, y, w, h);
+    //ellipse(x, y, w, h);
     
     // If using an image:
     // if (pI != null) {
-    //   image(PI, x, y, w, h);
+       image(PI, x, y, w, h);
     // }
+fill(225);
+text(health,TOP,CENTER);
   }
 
   void move() {

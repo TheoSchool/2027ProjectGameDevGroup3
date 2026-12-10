@@ -27,7 +27,7 @@ void display() {
     return y < -h;
   }
 
-  boolean isHit(Enemy r) {
+  boolean isHit(Enemy e) {
     float d = dist(x, y, r.x, r.y);
     return d < 50;
   }

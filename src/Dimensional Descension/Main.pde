@@ -18,6 +18,9 @@ player.add(new Player());
 enemy.add(new Enemy(int(random(width)),-60));
 }
 void draw() {
+if(gameState ==0){
+startScreen();
+} else if (gameState ==1) 
 background(50,80,77);
 for (Player p : player) {
 p.move();
@@ -33,6 +36,9 @@ startScreen();
 
 }
 void keyPressed() {
+if(gameState ==0){
+gameState =1;
+}
 for (Player p : player) {
  if (key == 'w' || key == 'W' || keyCode == UP)    p.moveUp = true;
  if (key == 's' || key == 'S' || keyCode == DOWN)  p.moveDown = true;

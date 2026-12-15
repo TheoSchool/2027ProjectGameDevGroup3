@@ -56,7 +56,7 @@ p.move();
 p.displayed();
 
 if (key =='c'|| key == 'C') {  
-    projectile.add(new Projectile(p.x,p.y));
+  //  projectile.add(new Projectile(p.x,p.y));
   }
  }
 

@@ -76,9 +76,9 @@ for (Player p : player) {
 void startScreen () {
  background(40,18,225); 
 fill(225);
-textSize(50);
+textSize(40);
 TextAlign(CENTER,CENTER);
-text("press any key to start game....",width/2,height/2);
+text("Press any key to start Dimensional Decension",width/2,height/2);
 }
 
 void mousePressed(){

@@ -12,9 +12,10 @@ int w,s,d,a,projectilespeed,score,gameState;
 boolean play;
 
 void setup() {
-size(1000,750);
+size(800,600);
 imageMode(CENTER);
 player.add(new Player());
+parasiteImg=loadImage("Parasite.png");
 enemy.add(new Enemy(int(random(width)),-60));
 }
 void draw() {

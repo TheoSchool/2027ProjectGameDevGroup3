@@ -12,7 +12,7 @@ class Enemy {
     y = startY;
     w = 40;
     h = 40;
-    pI=loadImage("Parasite.png");
+    pI=loadImage("enem1.png");
     speed = 3;
     health = 100;
 isHit=true;

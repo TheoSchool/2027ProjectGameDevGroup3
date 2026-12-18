@@ -29,12 +29,15 @@ textSize(20);
 text(score,TOP,LEFT);
 }
 
-void move() {
-if (moveUp) y-=speed;
-if (moveDown) y+=speed;
-if (moveLeft) x-=speed;
-if (moveRight) x+=speed;
+void move(char dir) {
+    if (dir == 'w') {
+      y = y - 50;
+    } else if (dir == 's') {
+      y = y + 50;
+    } else if (dir == 'a') {
+      x = x - 50;
+    } else if (dir == 'd') {
+      x = x + 50;
+    }
 }
-
-
 }
